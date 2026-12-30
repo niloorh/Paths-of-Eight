@@ -1,6 +1,6 @@
 # Puzzle Maze Game
 
-A Unity-based puzzle maze game developed as a course project for **Game Design & Development**. The player navigates a 3D maze, manages a score-based progression system, encounters special maze mechanics, and solves a collection of puzzles to unlock routes and reach the exit.
+A Unity-based puzzle maze game. The player navigates a 3D maze, manages a score-based progression system, encounters special maze mechanics, and solves a collection of puzzles to unlock routes and reach the exit.
 
 ## Overview
 
